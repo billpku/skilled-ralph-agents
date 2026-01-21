@@ -1,6 +1,8 @@
 # Skilled Ralph Agents
 
 A skill-driven autonomous agent system that iteratively improves outputs through self-evaluation loops.
+
+> This repository is based on the article: [Skills-Driven Ralph Agents in Action](https://medium.com/@yingbiao/skills-driven-ralph-agents-in-action-01d4713c0c4c)
 ![RALPH System Flow](./imgs/flow.png)
 ## Setup
 
