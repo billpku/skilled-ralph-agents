@@ -4,6 +4,11 @@ A skill-driven autonomous agent system that iteratively improves outputs through
 ![RALPH System Flow](./imgs/flow.png)
 ## Setup
 
+**Prerequisites:**
+- Python 3.11+
+- [uv](https://github.com/astral-sh/uv) package manager
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp) (for youtube-learner skill): `brew install yt-dlp` or `pip install yt-dlp`
+
 ```bash
 # Install dependencies
 uv sync
